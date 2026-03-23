@@ -32,15 +32,6 @@ Open http://localhost:3000 in your browser.
 - `pnpm start` - Start production server
 - `pnpm lint` - Run lint checks
 
-## Project Structure
-
-```text
-app/           # App Router pages and layouts
-components/    # Reusable UI components
-lib/           # Static data and helper files
-public/        # Public static assets
-```
-
 ## Notes
 
 - This project includes both JavaScript and TypeScript files.
