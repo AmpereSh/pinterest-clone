@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  
+  body {
+    @apply font-sans text-pinterest-black antialiased;
+    background-color: #FFFFFF;
+  }
+}
+
+@layer utilities {
+  /* Pinterest Masonry Grid - Exact column behavior */
+  .masonry-grid {
+    column-count: 2;
+    column-gap: 16px;
+    padding: 0 8px;
+  }
+  
+  @media (min-width: 768px) {
+    .masonry-grid {
+      column-count: 3;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .masonry-grid {
+      column-count: 4;
+    }
+  }
+  
+  @media (min-width: 1280px) {
+    .masonry-grid {
+      column-count: 5;
+    }
+  }
+  
+  @media (min-width: 1536px) {
+    .masonry-grid {
+      column-count: 6;
+    }
+  }
+  
+  .masonry-item {
+    break-inside: avoid;
+    margin-bottom: 16px;
+    display: inline-block;
+    width: 100%;
+  }
+}
